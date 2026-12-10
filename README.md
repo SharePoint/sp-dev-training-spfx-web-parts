@@ -1,46 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Developing with the SharePoint Framework: Web Parts
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-web-parts](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-web-parts) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-parts)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to creating client-side web parts using the SharePoint Framework. In addition, you will see how to leverage the SharePoint-hosted Workbench and use different parts of the SharePoint Framework API.
-
-> This module is also published as a Microsoft Learn module: [Developing with the SharePoint Framework: Web Parts](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-parts)
-
-## Lab - Developing with the SharePoint Framework: Web Parts
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-1. [Exercise - Create a SharePoint Framework client-side web part](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-parts/3-exercise-create-web-part)
-
-   In this exercise, you'll create a SharePoint Framework client-side web part.
-
-1. [Exercise - Testing with the SharePoint-hosted Workbench](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-parts/5-exercise-test-workbench)
-
-   In this exercise, you'll test your web part in the hosted workbench, and you will explore the different modes of the built-in gulp serve task.
-
-1. [Exercise - Exploring the SharePoint Framework API](https://learn.microsoft.com/training/modules/sharepoint-spfx-web-parts/7-exercise-api)
-
-   In this exercise, you'll explore a few different APIs available to you in the SharePoint Framework that are useful in many scenarios.
-
-## Demos
-
-- [Creating a SharePoint Framework Client-Side Web Part](./Demos/01-webpart)
-- [Testing with the SharePoint-hosted Workbench](./Demos/02-testing)
-- [Exploring the SharePoint Framework API](./Demos/03-spfxapi)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Developing with the SharePoint Framework: Web Parts](https://www.youtube.com/watch?v=m1l_sgSwKek&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                      Comments                      |
 | ------- | ------------------ | -------------------------------------------------- |
+| 1.23    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.22    | May 24, 2026       | FY2026Q4 content refresh; update to SPFx v1.23.0   |
 | 1.21    | December 13, 2024  | FY2025Q2 content refresh; update to SPFx v1.20.0   |
 | 1.20    | May 30, 2024       | FY2024Q4 content refresh; update to SPFx v1.19.0   |
